@@ -2,12 +2,9 @@
 
 Application de gestion de tâches type Kanban (Programmation Avancée Java, Coding Factory).
 
-## Équipe
+## Auteur
 
-- Denise Zahreddine
-- _Membre 2_
-- _Membre 3_
-- _Membre 4_
+- Denise Zahreddine (projet réalisé en solo)
 
 ## Lancer le projet
 
